@@ -1,0 +1,4 @@
+# Normalize to LF in the repository so Windows checkouts do not churn every file.
+* text=auto eol=lf
+*.png binary
+*.svg text

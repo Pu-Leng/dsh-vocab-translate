@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Selection translation and vocabulary notebook",
+    "description": "Select reasoning or reply text to translate it, read a Youdao dictionary card, and file words in a notebook that can sync to Shanbay."
+  },
+  "panel": {
+    "translate": "Translation",
+    "dictionary": "Dictionary",
+    "notebook": "Notebook"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: vocab-translate
+      name: 'dsh-vocab-translate'
